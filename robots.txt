@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wiki-28hvcb.isototo45jpy.site/sitemap.xml
